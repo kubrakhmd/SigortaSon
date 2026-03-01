@@ -1,0 +1,6 @@
+@SigortaSon.Api_HostAddress = http://localhost:5164
+
+GET {{SigortaSon.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/presentation/">
+    <Project Path="presentation/SigortaSon.Api/SigortaSon.Api.csproj" />
+  </Folder>
+  <Folder Name="/src/" />
+  <Folder Name="/src/Core/">
+    <Project Path="src/Core/SigortaSon.Application/SigortaSon.Application.csproj" />
+    <Project Path="src/Core/SigortaSon.Domain/SigortaSon.Domain.csproj" />
+  </Folder>
+  <Folder Name="/src/Infrastructure/">
+    <Project Path="src/Infrastructure/SigortaSon.Infrastructure/SigortaSon.Infrastructure.csproj" />
+    <Project Path="src/Infrastructure/SigortaSon.Persistence/SigortaSon.Persistence.csproj" />
+  </Folder>
+</Solution>
